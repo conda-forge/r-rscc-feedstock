@@ -3,7 +3,7 @@
 
 package:
   name: r-rscc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a37b36999d8ac398b47f6e9e8037bc4643a2dc47c0edaac0f8c74424a95a5983
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
